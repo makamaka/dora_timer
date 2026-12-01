@@ -13,18 +13,16 @@ if (-not $Config) { $Config = Join-Path $PSScriptRoot 'DoraTimer.config.psd1' }
 # ===== 設定ファイルがない時の設定（5 分の LT 用）=====
 $DefaultConfig = @{
     Sessions = @(
-        @{ Type = 'count';  Name = '導入';     Sec = 60; Bg = '#FFFFFF'; Image = '' }
-        @{ Type = 'normal'; Name = 'スタート'; Sec = 30; Sound = 'start.wav'; Image = 'normal.png' }
-        @{ Type = 'normal'; Name = '銅鑼';     Sec = 30; Sound = 'dora.wav'; Repeat = 7 }
-        @{ Type = 'end';    Name = '終了';     Play = $false }
+        @{ Type = 'count';  Name = 'トークタイム';  Sec = 300; Bg = '#FFFFFF'; Image = '' }
+        @{ Type = 'end';    Name = '終了'; Sound = 'dora.wav' }
     )
 }
 # 全体の設定の既定値（設定ファイルで書かなかった項目に使う）
 $GlobalDefaults = @{
     InitialSize    = 300      # 起動時のウィンドウサイズ（px）
     MinSize        = 120      # 最小サイズ（px）
-    ShowTime       = $false   # 中央の時間（0:20 など）
-    ShowRound      = $false   # 右下の回数（3/8 など）
+    ShowTime       = $true    # 中央の時間（0:20 など）
+    ShowRound      = $true    # 右下の回数（3/8 など）
     StartFlashText = 'START'  # 開始した時に中央に一瞬だけ出す文字。'' で出さない
     StartFlashSec  = 1        # その表示秒数
     EndText        = '完'     # 終了した時に右下に出す文字。'' で出さない
