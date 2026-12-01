@@ -61,10 +61,8 @@
     IdleBg   = '#404dc2'
 
     Sessions = @(                 # セッション。上から順に進む
-        @{ Type = 'count';  Name = '導入';     Sec = 60; Bg = '#FFFFFF'; Image = '' }
-        @{ Type = 'normal'; Name = 'スタート'; Sec = 30; Sound = 'start.wav'; Image = 'normal.png' }
-        @{ Type = 'normal'; Name = '銅鑼';     Sec = 30; Sound = 'dora.wav'; Repeat = 7 }
-        @{ Type = 'end';    Name = '終了';     Play = $false }
+        @{ Type = 'count';  Name = 'トークタイム';  Sec = 300; Bg = '#FFFFFF'; Image = '' }
+        @{ Type = 'end';    Name = '終了'; Sound = 'dora.wav' }
     )
 }
 ```
