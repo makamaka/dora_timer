@@ -17,6 +17,9 @@
     #       'normal' … 音を鳴らし、鳴動画像を出してから数える
     #       'end'    … ここで止まる。鳴動画像と EndText をリセットするまで出す
     # Sound / Play / Bg / Image / RingImage / RingBg は、書かなければ前のセッションと同じ
+    # 回ごとに鳴動画像を変える時は、Repeat を使わずにセッションを分けて書く（例）
+    #   @{ Type = 'normal'; Name = '銅鑼 1'; Sec = 30; Sound = 'dora.wav'; RingImage = 'ring1.png' }
+    #   @{ Type = 'normal'; Name = '銅鑼 2'; Sec = 30; RingImage = 'ring2.png' }
     Sessions = @(
         @{ Type = 'count';  Name = '導入';     Sec = 60; Bg = '#FFFFFF'; Image = '' }
         @{ Type = 'normal'; Name = 'スタート'; Sec = 30; Sound = 'start.wav'; Image = 'normal.png' }
